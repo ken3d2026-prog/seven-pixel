@@ -1,0 +1,87 @@
+{
+  "class": {
+    "name": "Seven Pixel",
+    "tagline": "Different minds. One pixel-perfect class.",
+    "grade": "Kelas 3D",
+    "major": "Intermediate 3D Animation",
+    "school_year": "2026",
+    "description": "Ruang digital untuk mengenal anggota kelas, berbagi cerita, dan merayakan setiap proses belajar."
+  },
+  "stats": {
+    "students": 7,
+    "boys": 6,
+    "girls": 1,
+    "class_motto": "Belajar • Mengamati • Kerjakan"
+  },
+  "students": [
+    {
+      "id": 1,
+      "name": "Rifky Syahrul Ramadhan",
+      "nickname": "Rifky",
+      "role": "Ketua Kelas",
+      "quote": "banyak berbicara dan banyak bertanya"
+    },
+    {
+      "id": 2,
+      "name": "Kevin Mubarak",
+      "nickname": "Kevin",
+      "role": "Sekretaris",
+      "quote": "Tetap penasaran, terus berkembang."
+    },
+    {
+      "id": 3,
+      "name": "Azkia Siti Hudzaifah",
+      "nickname": "Kia",
+      "role": "Bendahara",
+      "quote": "suka banyak tingkah tapi seru"
+    },
+    {
+      "id": 4,
+      "name": "Dhia Asytar",
+      "nickname": "Astar",
+      "role": "Anggota",
+      "quote": "Sedikit berbicara, tapi mudah memahami Blender 3D"
+    },
+    {
+      "id": 5,
+      "name": "Yusuf Supriyadi",
+      "nickname": "Yusuf",
+      "role": "Anggota",
+      "quote": "Selalu optimis dan positif"
+    },
+    {
+      "id": 6,
+      "name": "Muhamad Alif Ramadhan",
+      "nickname": "Alif",
+      "role": "Anggota",
+      "quote": "Music Vibes dan Chill"
+    },
+    {
+      "id": 7,
+      "name": "Evan Pandyagadi",
+      "nickname": "Evan",
+      "role": "Anggota",
+      "quote": "Bawa energi baik ke mana pun."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Class Project",
+      "date": "Segera hadir",
+      "description": "Kolaborasi dan karya bersama Seven Pixel.",
+      "icon": "✦"
+    },
+    {
+      "title": "Study Session",
+      "date": "Agenda kelas",
+      "description": "Belajar bareng, bertumbuh bareng.",
+      "icon": "⌘"
+    },
+    {
+      "title": "Memory Archive",
+      "date": "Dalam proses",
+      "description": "Dokumentasi momen terbaik kelas.",
+      "icon": "▣"
+    }
+  ]
+}
